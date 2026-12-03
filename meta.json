@@ -1,0 +1,289 @@
+{
+ "id": "w215",
+ "repo": "saitetsubunko",
+ "repository": "https://github.com/boku-kai/saitetsubunko",
+ "title": "祭姪文稿",
+ "writer": "顔真卿",
+ "script": "行書・草書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Jizhiwengao_xqf.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jizhiwengao_xqf.jpg",
+   "width": 1070,
+   "height": 350,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "Transferred from zh.wikipedia to Commons by Shizhao using CommonsHelper. Original uploader was Fugu at zh.wikipedia",
+   "description": "​唐朝颜真卿行书《祭姪文稿》小全幅。",
+   "date": "758"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Jizhiwengao1.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jizhiwengao1.jpg",
+   "width": 700,
+   "height": 1292,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "",
+   "description": "唐朝颜真卿(709-785)行书《祭侄文稿》局部（1）。",
+   "date": ""
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Yan_Zhenqing_-_Draft_of_a_Requiem_to_My_Nephew.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/70/Yan_Zhenqing_-_Draft_of_a_Requiem_to_My_Nephew.jpg",
+   "width": 6903,
+   "height": 400,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing 顏真卿 (709–785)",
+   "credit": "Decipher the Calligraphy. NPM's Anime Carnival (exhibit). Taipei: National Palace Museum.",
+   "description": "During the An Lushan Rebellion, rebel forces invaded and sacked Changshan (常山). At the time, Yan Gaoqing (顏杲卿, 692–756)—Yan Zhenqing's cousin—served as the Magistrate of Changshan. Both he and his son Yan Jiming (顏季明) perished during the conflict. Yan Zhenqing alluded to the incident in this work: \"",
+   "date": "758"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Yan_Zhenqing_Ji_Zhi_Wen_Gao.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yan_Zhenqing_Ji_Zhi_Wen_Gao.jpg",
+   "width": 477,
+   "height": 341,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "http://www.seattlecentral.org/faculty/cmalody/T3ma/chinacallig.htm",
+   "description": "[唐]颜真卿 《祭姪文稿》（局部） 纸本行草墨迹 纵28.2厘米，横72.3厘米，25行，共230字 现藏台湾國立故宫博物院",
+   "date": ""
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%94%90%E9%A1%8F%E7%9C%9F%E5%8D%BF%E7%A5%AD%E5%A7%AA%E6%96%87%E7%A8%BF_%E5%8D%B7.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E5%94%90%E9%A1%8F%E7%9C%9F%E5%8D%BF%E7%A5%AD%E5%A7%AA%E6%96%87%E7%A8%BF_%E5%8D%B7.png",
+   "width": 2831,
+   "height": 2119,
+   "license": "CC0",
+   "artist": "",
+   "credit": "Own work",
+   "description": "​唐顏真卿祭姪文稿 卷",
+   "date": "Tang dynasty (618–907)"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%A5%AD%E4%BE%84%E6%96%87%E7%A8%BF%E5%8D%B7.%E5%94%90.%E9%A1%8F%E7%9C%9F%E5%8D%BF.%E7%BA%B8%E6%9C%AC%E8%A1%8C%E4%B9%A6.%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E8%97%8F_(cropped).tif",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E7%A5%AD%E4%BE%84%E6%96%87%E7%A8%BF%E5%8D%B7.%E5%94%90.%E9%A1%8F%E7%9C%9F%E5%8D%BF.%E7%BA%B8%E6%9C%AC%E8%A1%8C%E4%B9%A6.%E5%8F%B0%E5%8C%97%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%E8%97%8F_%28cropped%29.tif",
+   "width": 15610,
+   "height": 5784,
+   "license": "Public domain",
+   "artist": "Yan Zhenqing",
+   "credit": "https://digitalarchive.npm.gov.tw/Painting/Content?pid=3&amp;Dept=P",
+   "description": "​祭侄文稿卷.唐.顏真卿.纸本行书.台北故宫博物院藏",
+   "date": "758"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/967413",
+   "title": "顔真卿祭姪文稿",
+   "year": 1924,
+   "source": "https://dl.ndl.go.jp/pid/967413",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/967413/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/967413/images/003.jpg",
+     "thumb": "ndl/967413/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/967413/R0000003",
+     "width": 4078,
+     "height": 2662,
+     "rect": [
+      380,
+      460,
+      1440,
+      1840
+     ]
+    },
+    {
+     "file": "ndl/967413/images/004-1.jpg",
+     "thumb": "ndl/967413/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/967413/R0000004",
+     "width": 4078,
+     "height": 2662,
+     "rect": [
+      2271,
+      465,
+      1374,
+      1913
+     ]
+    },
+    {
+     "file": "ndl/967413/images/004-2.jpg",
+     "thumb": "ndl/967413/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/967413/R0000004",
+     "width": 4078,
+     "height": 2662,
+     "rect": [
+      396,
+      461,
+      1374,
+      1876
+     ]
+    },
+    {
+     "file": "ndl/967413/images/005.jpg",
+     "thumb": "ndl/967413/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/967413/R0000005",
+     "width": 4078,
+     "height": 2662,
+     "rect": [
+      2174,
+      436,
+      1448,
+      1904
+     ]
+    },
+    {
+     "file": "ndl/967413/images/006.jpg",
+     "thumb": "ndl/967413/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/967413/R0000006",
+     "width": 4078,
+     "height": 2662,
+     "rect": [
+      2120,
+      550,
+      1510,
+      1780
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1151226",
+   "title": "複製本 (1939 年)",
+   "year": 1939,
+   "source": "https://dl.ndl.go.jp/pid/1151226",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1151226/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1151226/images/023.jpg",
+     "thumb": "ndl/1151226/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000023",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      346,
+      449,
+      1059,
+      2047
+     ]
+    },
+    {
+     "file": "ndl/1151226/images/024-1.jpg",
+     "thumb": "ndl/1151226/thumbs/024-1.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000024",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      1458,
+      446,
+      992,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1151226/images/024-2.jpg",
+     "thumb": "ndl/1151226/thumbs/024-2.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000024",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      352,
+      440,
+      998,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1151226/images/025-1.jpg",
+     "thumb": "ndl/1151226/thumbs/025-1.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000025",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      1447,
+      443,
+      995,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1151226/images/025-2.jpg",
+     "thumb": "ndl/1151226/thumbs/025-2.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000025",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      346,
+      443,
+      998,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1151226/images/026.jpg",
+     "thumb": "ndl/1151226/thumbs/026.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1151226/R0000026",
+     "width": 2859,
+     "height": 2863,
+     "rect": [
+      1405,
+      452,
+      1054,
+      2047
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 172,
+  "books": [
+   {
+    "book": "祭姪文稿 (1924 年の複製)",
+    "year": "1924",
+    "source": "https://dl.ndl.go.jp/pid/967413",
+    "holder": "国立国会図書館",
+    "count": 172,
+    "scripts": {
+     "行書": 172
+    }
+   }
+  ]
+ }
+}
